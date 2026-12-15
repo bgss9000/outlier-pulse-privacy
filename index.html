@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — OutlierPulse for YouTube</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.65;
+      color: #0f172a;
+      background: #f8fafc;
+    }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    h2 { font-size: 18px; margin-top: 28px; }
+    .muted { color: #64748b; font-size: 14px; }
+    code { background: #e2e8f0; padding: 2px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — OutlierPulse for YouTube</h1>
+  <p class="muted">Last updated: December 15, 2026</p>
+
+  <h2>1. Summary</h2>
+  <p>OutlierPulse for YouTube is a privacy-first browser extension. All YouTube video scanning, outlier calculations, saved ideas, and CSV exports happen <strong>100% locally inside your browser</strong>. We do not collect, track, sell, or transmit your browsing history or personal data.</p>
+
+  <h2>2. Data Stored Locally</h2>
+  <p>The extension uses Chrome's local storage (<code>chrome.storage.local</code>) strictly on your device to store:</p>
+  <ul>
+    <li>Your extension preferences (enabled/disabled, toolbar visibility).</li>
+    <li>Your bookmarked outlier video ideas.</li>
+    <li>A temporary 24-hour cache of public YouTube channel subscriber counts to reduce repeated page requests.</li>
+    <li>Your optional Pro license status (if activated).</li>
+  </ul>
+
+  <h2>3. Network Requests</h2>
+  <p>OutlierPulse only makes two types of network requests:</p>
+  <ul>
+    <li><strong>Public YouTube channel pages (<code>youtube.com</code>):</strong> Requested without cookies (<code>credentials: "omit"</code>) solely to read publicly visible subscriber counts for calculating outlier ratios.</li>
+    <li><strong>Gumroad License Verification API (<code>api.gumroad.com</code>):</strong> Called <em>only</em> when you manually paste a Pro license key and click "Activate".</li>
+  </ul>
+
+  <h2>4. No Tracking or Analytics</h2>
+  <p>We do not use Google Analytics, third-party trackers, advertising SDKs, or external databases.</p>
+
+  <h2>5. Affiliation Disclaimer</h2>
+  <p>OutlierPulse is an independent tool and is not affiliated with, endorsed by, or sponsored by YouTube or Google LLC.</p>
+
+  <h2>6. Contact</h2>
+  <p>For questions, support, or data inquiries, email: <strong>support@example.com</strong> (replace with your support email before publishing).</p>
+</body>
+</html>
